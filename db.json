@@ -1,0 +1,2050 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Usuário Demo",
+      "email": "demo@cinevault.com",
+      "senha": "123456"
+    },
+    {
+      "id": 2,
+      "nome": "Ana Souza",
+      "email": "ana@cinevault.com",
+      "senha": "123456"
+    }
+  ],
+  "filmes": [
+    {
+      "id": 1,
+      "titulo": "Duro de Matar",
+      "genero": "Ação",
+      "ano": 1988,
+      "nota": 8.2,
+      "sinopse": "Um policial fica preso em um arranha-céu tomado por terroristas na véspera de Natal e precisa agir sozinho.",
+      "capa": "https://picsum.photos/seed/durodematar/400/600",
+      "duracao": 132
+    },
+    {
+      "id": 2,
+      "titulo": "Mad Max: Estrada da Fúria",
+      "genero": "Ação",
+      "ano": 2015,
+      "nota": 8.1,
+      "sinopse": "Em um deserto pós-apocalíptico, um sobrevivente se une a uma comandante rebelde fugindo de um tirano cruel.",
+      "capa": "https://picsum.photos/seed/madmaxestradadafuria/400/600",
+      "duracao": 120
+    },
+    {
+      "id": 3,
+      "titulo": "John Wick",
+      "genero": "Ação",
+      "ano": 2014,
+      "nota": 7.4,
+      "sinopse": "Um ex-assassino de elite volta à ativa para vingar a morte de seu cachorro e reaver seu carro roubado.",
+      "capa": "https://picsum.photos/seed/johnwick/400/600",
+      "duracao": 101
+    },
+    {
+      "id": 4,
+      "titulo": "Gladiador",
+      "genero": "Ação",
+      "ano": 2000,
+      "nota": 8.5,
+      "sinopse": "Um general romano traído é escravizado e se torna gladiador para vingar a morte de sua família.",
+      "capa": "https://picsum.photos/seed/gladiador/400/600",
+      "duracao": 155
+    },
+    {
+      "id": 5,
+      "titulo": "Velozes e Furiosos 5",
+      "genero": "Ação",
+      "ano": 2011,
+      "nota": 7.3,
+      "sinopse": "Uma equipe de pilotos planeja um grande golpe contra um chefão do crime no Rio de Janeiro.",
+      "capa": "https://picsum.photos/seed/velozesefuriosos5/400/600",
+      "duracao": 130
+    },
+    {
+      "id": 6,
+      "titulo": "Missão: Impossível",
+      "genero": "Ação",
+      "ano": 1996,
+      "nota": 7.1,
+      "sinopse": "Um agente é acusado de trair sua equipe e precisa descobrir o verdadeiro traidor para limpar seu nome.",
+      "capa": "https://picsum.photos/seed/missaoimpossivel/400/600",
+      "duracao": 110
+    },
+    {
+      "id": 7,
+      "titulo": "300",
+      "genero": "Ação",
+      "ano": 2007,
+      "nota": 7.6,
+      "sinopse": "Trezentos guerreiros espartanos enfrentam um exército persa muito maior no desfiladeiro das Termópilas.",
+      "capa": "https://picsum.photos/seed/300/400/600",
+      "duracao": 117
+    },
+    {
+      "id": 8,
+      "titulo": "O Exterminador do Futuro 2: O Julgamento Final",
+      "genero": "Ação",
+      "ano": 1991,
+      "nota": 8.6,
+      "sinopse": "Um robô reprogramado protege um garoto que será fundamental no futuro da humanidade contra um inimigo ainda mais avançado.",
+      "capa": "https://picsum.photos/seed/oexterminadordofuturo2ojulgamentofinal/400/600",
+      "duracao": 137
+    },
+    {
+      "id": 9,
+      "titulo": "Top Gun: Maverick",
+      "genero": "Ação",
+      "ano": 2022,
+      "nota": 8.3,
+      "sinopse": "Um piloto veterano treina uma nova geração para uma missão quase impossível.",
+      "capa": "https://picsum.photos/seed/topgunmaverick/400/600",
+      "duracao": 130
+    },
+    {
+      "id": 10,
+      "titulo": "Resgate",
+      "genero": "Ação",
+      "ano": 2020,
+      "nota": 6.7,
+      "sinopse": "Um mercenário aceita a missão de resgatar o filho sequestrado de um magnata do crime.",
+      "capa": "https://picsum.photos/seed/resgate/400/600",
+      "duracao": 117
+    },
+    {
+      "id": 11,
+      "titulo": "Equalizer - O Protetor",
+      "genero": "Ação",
+      "ano": 2014,
+      "nota": 7.2,
+      "sinopse": "Um homem com passado misterioso usa suas habilidades letais para proteger os mais fracos de criminosos locais.",
+      "capa": "https://picsum.photos/seed/equalizeroprotetor/400/600",
+      "duracao": 132
+    },
+    {
+      "id": 12,
+      "titulo": "Atômica",
+      "genero": "Ação",
+      "ano": 2017,
+      "nota": 6.7,
+      "sinopse": "Uma espiga britânica é enviada a Berlim para recuperar uma lista que pode expor agentes de todo o mundo.",
+      "capa": "https://picsum.photos/seed/atomica/400/600",
+      "duracao": 115
+    },
+    {
+      "id": 13,
+      "titulo": "Os Vingadores",
+      "genero": "Ação",
+      "ano": 2012,
+      "nota": 8,
+      "sinopse": "Um grupo de heróis se une pela primeira vez para impedir uma invasão alienígena à Terra.",
+      "capa": "https://picsum.photos/seed/osvingadores/400/600",
+      "duracao": 143
+    },
+    {
+      "id": 14,
+      "titulo": "Pantera Negra",
+      "genero": "Ação",
+      "ano": 2018,
+      "nota": 7.3,
+      "sinopse": "O novo rei de uma nação tecnologicamente avançada precisa proteger seu povo de uma ameaça vinda de dentro.",
+      "capa": "https://picsum.photos/seed/panteranegra/400/600",
+      "duracao": 134
+    },
+    {
+      "id": 15,
+      "titulo": "Kill Bill: Volume 1",
+      "genero": "Ação",
+      "ano": 2003,
+      "nota": 8.1,
+      "sinopse": "Uma ex-assassina desperta de um coma decidida a se vingar de todos que a traíram.",
+      "capa": "https://picsum.photos/seed/killbillvolume1/400/600",
+      "duracao": 111
+    },
+    {
+      "id": 16,
+      "titulo": "Velocidade Máxima",
+      "genero": "Ação",
+      "ano": 1994,
+      "nota": 7.3,
+      "sinopse": "Um policial precisa manter um ônibus acima de uma certa velocidade para evitar que uma bomba exploda.",
+      "capa": "https://picsum.photos/seed/velocidademaxima/400/600",
+      "duracao": 116
+    },
+    {
+      "id": 17,
+      "titulo": "Missão: Impossível - Fallout",
+      "genero": "Ação",
+      "ano": 2018,
+      "nota": 7.7,
+      "sinopse": "Um agente corre contra o tempo para impedir que material nuclear caia em mãos erradas após uma missão dar errado.",
+      "capa": "https://picsum.photos/seed/missaoimpossivelfallout/400/600",
+      "duracao": 147
+    },
+    {
+      "id": 18,
+      "titulo": "Rambo: Programado para Matar",
+      "genero": "Ação",
+      "ano": 1985,
+      "nota": 7,
+      "sinopse": "Um veterano de guerra perseguido pela polícia em uma cidade pequena usa seu treinamento militar para sobreviver.",
+      "capa": "https://picsum.photos/seed/ramboprogramadoparamatar/400/600",
+      "duracao": 96
+    },
+    {
+      "id": 19,
+      "titulo": "Os Mercenários",
+      "genero": "Ação",
+      "ano": 2010,
+      "nota": 6.4,
+      "sinopse": "Um grupo de mercenários veteranos aceita uma missão para derrubar um ditador em uma ilha sul-americana.",
+      "capa": "https://picsum.photos/seed/osmercenarios/400/600",
+      "duracao": 103
+    },
+    {
+      "id": 20,
+      "titulo": "Invasão à Casa Branca",
+      "genero": "Ação",
+      "ano": 2013,
+      "nota": 6.5,
+      "sinopse": "Um agente de segurança precisa salvar o presidente quando a Casa Branca é tomada por um grupo paramilitar.",
+      "capa": "https://picsum.photos/seed/invasaoacasabranca/400/600",
+      "duracao": 119
+    },
+    {
+      "id": 21,
+      "titulo": "Indiana Jones e os Caçadores da Arca Perdida",
+      "genero": "Aventura",
+      "ano": 1981,
+      "nota": 8.4,
+      "sinopse": "Um arqueólogo aventureiro corre contra nazistas em busca de um artefato bíblico de poder incalculável.",
+      "capa": "https://picsum.photos/seed/indianajoneseoscacadoresdaarcaperdida/400/600",
+      "duracao": 115
+    },
+    {
+      "id": 22,
+      "titulo": "Piratas do Caribe: A Maldição do Pérola Negra",
+      "genero": "Aventura",
+      "ano": 2003,
+      "nota": 8,
+      "sinopse": "Um pirata excêntrico se une a um ferreiro para resgatar uma garota sequestrada por uma tripulação amaldiçoada.",
+      "capa": "https://picsum.photos/seed/piratasdocaribeamaldicaodoperolanegra/400/600",
+      "duracao": 143
+    },
+    {
+      "id": 23,
+      "titulo": "As Aventuras de Pi",
+      "genero": "Aventura",
+      "ano": 2012,
+      "nota": 7.9,
+      "sinopse": "Um jovem naufraga em alto mar e precisa sobreviver em um bote junto a um tigre de bengala.",
+      "capa": "https://picsum.photos/seed/asaventurasdepi/400/600",
+      "duracao": 127
+    },
+    {
+      "id": 24,
+      "titulo": "Jumanji: Bem-Vindo à Selva",
+      "genero": "Aventura",
+      "ano": 2017,
+      "nota": 6.9,
+      "sinopse": "Quatro adolescentes são transportados para dentro de um jogo de videogame ambientado numa selva perigosa.",
+      "capa": "https://picsum.photos/seed/jumanjibemvindoaselva/400/600",
+      "duracao": 119
+    },
+    {
+      "id": 25,
+      "titulo": "Jornada nas Estrelas",
+      "genero": "Aventura",
+      "ano": 2009,
+      "nota": 7.9,
+      "sinopse": "Uma jovem tripulação parte em sua primeira missão a bordo da nave Enterprise rumo ao desconhecido.",
+      "capa": "https://picsum.photos/seed/jornadanasestrelas/400/600",
+      "duracao": 127
+    },
+    {
+      "id": 26,
+      "titulo": "O Senhor dos Anéis: A Sociedade do Anel",
+      "genero": "Aventura",
+      "ano": 2001,
+      "nota": 8.8,
+      "sinopse": "Um hobbit recebe a missão de destruir um anel capaz de dar poder absoluto a um senhor das trevas.",
+      "capa": "https://picsum.photos/seed/osenhordosaneisasociedadedoanel/400/600",
+      "duracao": 178
+    },
+    {
+      "id": 27,
+      "titulo": "Jurassic Park",
+      "genero": "Aventura",
+      "ano": 1993,
+      "nota": 8.2,
+      "sinopse": "Um parque temático com dinossauros clonados sai do controle durante a visita de um grupo de cientistas.",
+      "capa": "https://picsum.photos/seed/jurassicpark/400/600",
+      "duracao": 127
+    },
+    {
+      "id": 28,
+      "titulo": "Tomb Raider: A Origem",
+      "genero": "Aventura",
+      "ano": 2018,
+      "nota": 6.3,
+      "sinopse": "Uma jovem arqueóloga parte em uma ilha misteriosa para descobrir o destino de seu pai desaparecido.",
+      "capa": "https://picsum.photos/seed/tombraideraorigem/400/600",
+      "duracao": 118
+    },
+    {
+      "id": 29,
+      "titulo": "A Lenda do Tesouro Perdido",
+      "genero": "Aventura",
+      "ano": 2004,
+      "nota": 6.9,
+      "sinopse": "Um historiador segue pistas escondidas em documentos históricos para encontrar um tesouro lendário.",
+      "capa": "https://picsum.photos/seed/alendadotesouroperdido/400/600",
+      "duracao": 131
+    },
+    {
+      "id": 30,
+      "titulo": "Robin Hood: A Origem",
+      "genero": "Aventura",
+      "ano": 2010,
+      "nota": 6.7,
+      "sinopse": "Um arqueiro retorna das Cruzadas e se torna o lendário fora da lei que rouba dos ricos para dar aos pobres.",
+      "capa": "https://picsum.photos/seed/robinhoodaorigem/400/600",
+      "duracao": 140
+    },
+    {
+      "id": 31,
+      "titulo": "Uncharted",
+      "genero": "Aventura",
+      "ano": 2022,
+      "nota": 6.3,
+      "sinopse": "Um jovem caçador de tesouros se une a um veterano para encontrar uma fortuna perdida há séculos.",
+      "capa": "https://picsum.photos/seed/uncharted/400/600",
+      "duracao": 116
+    },
+    {
+      "id": 32,
+      "titulo": "Free Guy - Assumindo o Controle",
+      "genero": "Aventura",
+      "ano": 2021,
+      "nota": 7.1,
+      "sinopse": "Um personagem secundário de um videogame descobre que está vivo e decide se tornar o herói da própria história.",
+      "capa": "https://picsum.photos/seed/freeguyassumindoocontrole/400/600",
+      "duracao": 115
+    },
+    {
+      "id": 33,
+      "titulo": "O Náufrago",
+      "genero": "Aventura",
+      "ano": 2000,
+      "nota": 7.8,
+      "sinopse": "Um executivo sobrevive a um acidente aéreo e passa anos isolado em uma ilha deserta.",
+      "capa": "https://picsum.photos/seed/onaufrago/400/600",
+      "duracao": 143
+    },
+    {
+      "id": 34,
+      "titulo": "127 Horas",
+      "genero": "Aventura",
+      "ano": 2010,
+      "nota": 7.6,
+      "sinopse": "Um montanhista tem o braço preso sob uma pedra em um cânion isolado e precisa tomar uma decisão extrema para sobreviver.",
+      "capa": "https://picsum.photos/seed/127horas/400/600",
+      "duracao": 94
+    },
+    {
+      "id": 35,
+      "titulo": "Viagem ao Centro da Terra",
+      "genero": "Aventura",
+      "ano": 2008,
+      "nota": 6.1,
+      "sinopse": "Um cientista e seu sobrinho descobrem um mundo subterrâneo cheio de criaturas e paisagens impossíveis.",
+      "capa": "https://picsum.photos/seed/viagemaocentrodaterra/400/600",
+      "duracao": 93
+    },
+    {
+      "id": 36,
+      "titulo": "Se Beber, Não Case!",
+      "genero": "Comédia",
+      "ano": 2009,
+      "nota": 7.7,
+      "sinopse": "Três amigos acordam sem memória após uma despedida de solteiro em Las Vegas e precisam encontrar o noivo desaparecido.",
+      "capa": "https://picsum.photos/seed/sebebernaocase/400/600",
+      "duracao": 100
+    },
+    {
+      "id": 37,
+      "titulo": "Superbad - É Hoje",
+      "genero": "Comédia",
+      "ano": 2007,
+      "nota": 7.6,
+      "sinopse": "Dois amigos inseparáveis tentam comprar bebida para uma festa na última noite antes de irem para faculdades diferentes.",
+      "capa": "https://picsum.photos/seed/superbadehoje/400/600",
+      "duracao": 113
+    },
+    {
+      "id": 38,
+      "titulo": "Curtindo a Vida Adoidado",
+      "genero": "Comédia",
+      "ano": 1986,
+      "nota": 7.8,
+      "sinopse": "Um estudante engenhoso mata aula com os amigos para viver um dia inesquecível pela cidade.",
+      "capa": "https://picsum.photos/seed/curtindoavidaadoidado/400/600",
+      "duracao": 103
+    },
+    {
+      "id": 39,
+      "titulo": "Esqueceram de Mim",
+      "genero": "Comédia",
+      "ano": 1990,
+      "nota": 7.7,
+      "sinopse": "Um garoto é deixado para trás quando a família viaja e precisa defender a casa de dois ladrões trapalhões.",
+      "capa": "https://picsum.photos/seed/esqueceramdemim/400/600",
+      "duracao": 103
+    },
+    {
+      "id": 40,
+      "titulo": "Debi & Lóide",
+      "genero": "Comédia",
+      "ano": 1994,
+      "nota": 7.2,
+      "sinopse": "Dois amigos desastrados atravessam o país para devolver uma maleta cheia de dinheiro à dona certa.",
+      "capa": "https://picsum.photos/seed/debiloide/400/600",
+      "duracao": 107
+    },
+    {
+      "id": 41,
+      "titulo": "Loucademia de Polícia",
+      "genero": "Comédia",
+      "ano": 1984,
+      "nota": 6.7,
+      "sinopse": "Um grupo de recrutas inadequados tenta sobreviver ao treinamento em uma academia de polícia bagunçada.",
+      "capa": "https://picsum.photos/seed/loucademiadepolicia/400/600",
+      "duracao": 96
+    },
+    {
+      "id": 42,
+      "titulo": "O Máscara",
+      "genero": "Comédia",
+      "ano": 1994,
+      "nota": 6.9,
+      "sinopse": "Um bancário tímido encontra uma máscara mágica que liberta sua personalidade mais exagerada e caótica.",
+      "capa": "https://picsum.photos/seed/omascara/400/600",
+      "duracao": 101
+    },
+    {
+      "id": 43,
+      "titulo": "Como Se Fosse a Primeira Vez",
+      "genero": "Comédia",
+      "ano": 2004,
+      "nota": 6.8,
+      "sinopse": "Um homem se apaixona por uma mulher que perde a memória todos os dias e precisa reconquistá-la diariamente.",
+      "capa": "https://picsum.photos/seed/comosefosseaprimeiravez/400/600",
+      "duracao": 99
+    },
+    {
+      "id": 44,
+      "titulo": "Click",
+      "genero": "Comédia",
+      "ano": 2006,
+      "nota": 6.4,
+      "sinopse": "Um pai estressado ganha um controle remoto universal que avança o tempo de sua própria vida.",
+      "capa": "https://picsum.photos/seed/click/400/600",
+      "duracao": 107
+    },
+    {
+      "id": 45,
+      "titulo": "Bean: O Filme",
+      "genero": "Comédia",
+      "ano": 1997,
+      "nota": 6.1,
+      "sinopse": "Um homem desastrado é enviado aos Estados Unidos para representar um museu britânico em uma exposição de arte.",
+      "capa": "https://picsum.photos/seed/beanofilme/400/600",
+      "duracao": 89
+    },
+    {
+      "id": 46,
+      "titulo": "Se Eu Fosse Você",
+      "genero": "Comédia",
+      "ano": 2006,
+      "nota": 7,
+      "sinopse": "Um casal em crise troca de corpo após um ritual e passa a viver a vida um do outro.",
+      "capa": "https://picsum.photos/seed/seeufossevoce/400/600",
+      "duracao": 102
+    },
+    {
+      "id": 47,
+      "titulo": "Minha Mãe é uma Peça",
+      "genero": "Comédia",
+      "ano": 2013,
+      "nota": 6.9,
+      "sinopse": "Uma mãe extrovertida e atrapalhada causa confusão na vida dos filhos enquanto tenta ajudar.",
+      "capa": "https://picsum.photos/seed/minhamaeeumapeca/400/600",
+      "duracao": 90
+    },
+    {
+      "id": 48,
+      "titulo": "De Pernas Pro Ar",
+      "genero": "Comédia",
+      "ano": 2010,
+      "nota": 6.5,
+      "sinopse": "Após o divórcio, uma executiva decide reerguer a vida abrindo uma loja de produtos eróticos.",
+      "capa": "https://picsum.photos/seed/depernasproar/400/600",
+      "duracao": 90
+    },
+    {
+      "id": 49,
+      "titulo": "O Auto da Compadecida",
+      "genero": "Comédia",
+      "ano": 2000,
+      "nota": 8.6,
+      "sinopse": "Dois amigos do interior do Nordeste se metem em confusões que terminam em um julgamento entre o Céu e o Inferno.",
+      "capa": "https://picsum.photos/seed/oautodacompadecida/400/600",
+      "duracao": 104
+    },
+    {
+      "id": 50,
+      "titulo": "Zoolander",
+      "genero": "Comédia",
+      "ano": 2001,
+      "nota": 6.5,
+      "sinopse": "Um modelo de pouca inteligência é manipulado para participar de um plano de assassinato no mundo da moda.",
+      "capa": "https://picsum.photos/seed/zoolander/400/600",
+      "duracao": 89
+    },
+    {
+      "id": 51,
+      "titulo": "Borat",
+      "genero": "Comédia",
+      "ano": 2006,
+      "nota": 7.3,
+      "sinopse": "Um jornalista do Cazaquistão viaja pelos Estados Unidos produzindo um documentário cheio de situações constrangedoras.",
+      "capa": "https://picsum.photos/seed/borat/400/600",
+      "duracao": 84
+    },
+    {
+      "id": 52,
+      "titulo": "As Branquelas",
+      "genero": "Comédia",
+      "ano": 2004,
+      "nota": 5.8,
+      "sinopse": "Dois agentes do FBI se disfarçam de socialites para proteger as herdeiras de um sequestro.",
+      "capa": "https://picsum.photos/seed/asbranquelas/400/600",
+      "duracao": 109
+    },
+    {
+      "id": 53,
+      "titulo": "Entrando numa Roubada",
+      "genero": "Comédia",
+      "ano": 2008,
+      "nota": 7,
+      "sinopse": "Um grupo de atores mimados vai parar em uma selva de verdade durante as gravações de um filme de guerra.",
+      "capa": "https://picsum.photos/seed/entrandonumaroubada/400/600",
+      "duracao": 107
+    },
+    {
+      "id": 54,
+      "titulo": "O Exorcista",
+      "genero": "Terror",
+      "ano": 1973,
+      "nota": 8,
+      "sinopse": "Uma mãe busca ajuda de dois padres quando sua filha começa a apresentar um comportamento aterrorizante e inexplicável.",
+      "capa": "https://picsum.photos/seed/oexorcista/400/600",
+      "duracao": 122
+    },
+    {
+      "id": 55,
+      "titulo": "Invocação do Mal",
+      "genero": "Terror",
+      "ano": 2013,
+      "nota": 7.5,
+      "sinopse": "Um casal de investigadores paranormais ajuda uma família atormentada por uma presença sombria em sua nova casa.",
+      "capa": "https://picsum.photos/seed/invocacaodomal/400/600",
+      "duracao": 112
+    },
+    {
+      "id": 56,
+      "titulo": "Halloween: A Noite do Terror",
+      "genero": "Terror",
+      "ano": 1978,
+      "nota": 7.7,
+      "sinopse": "Um assassino foge de um hospício e retorna à cidade natal para aterrorizar uma babá em uma noite de Halloween.",
+      "capa": "https://picsum.photos/seed/halloweenanoitedoterror/400/600",
+      "duracao": 91
+    },
+    {
+      "id": 57,
+      "titulo": "Sexta-Feira 13",
+      "genero": "Terror",
+      "ano": 1980,
+      "nota": 6.4,
+      "sinopse": "Conselheiros de um acampamento de verão são caçados um a um por um assassino desconhecido.",
+      "capa": "https://picsum.photos/seed/sextafeira13/400/600",
+      "duracao": 95
+    },
+    {
+      "id": 58,
+      "titulo": "A Hora do Pesadelo",
+      "genero": "Terror",
+      "ano": 1984,
+      "nota": 7.4,
+      "sinopse": "Um grupo de adolescentes é perseguido em seus sonhos por um assassino que pode matá-los enquanto dormem.",
+      "capa": "https://picsum.photos/seed/ahoradopesadelo/400/600",
+      "duracao": 91
+    },
+    {
+      "id": 59,
+      "titulo": "It: A Coisa",
+      "genero": "Terror",
+      "ano": 2017,
+      "nota": 7.3,
+      "sinopse": "Um grupo de crianças enfrenta uma entidade ancestral que assume a forma de seus maiores medos.",
+      "capa": "https://picsum.photos/seed/itacoisa/400/600",
+      "duracao": 135
+    },
+    {
+      "id": 60,
+      "titulo": "Hereditário",
+      "genero": "Terror",
+      "ano": 2018,
+      "nota": 7.3,
+      "sinopse": "Após a morte da avó, uma família começa a desvendar segredos sombrios escondidos em sua árvore genealógica.",
+      "capa": "https://picsum.photos/seed/hereditario/400/600",
+      "duracao": 127
+    },
+    {
+      "id": 61,
+      "titulo": "Corra!",
+      "genero": "Terror",
+      "ano": 2017,
+      "nota": 7.7,
+      "sinopse": "Um jovem descobre verdades perturbadoras ao visitar a família da namorada pela primeira vez.",
+      "capa": "https://picsum.photos/seed/corra/400/600",
+      "duracao": 104
+    },
+    {
+      "id": 62,
+      "titulo": "Atividade Paranormal",
+      "genero": "Terror",
+      "ano": 2007,
+      "nota": 6.3,
+      "sinopse": "Um casal instala câmeras em casa para registrar uma presença estranha que os assombra durante a noite.",
+      "capa": "https://picsum.photos/seed/atividadeparanormal/400/600",
+      "duracao": 86
+    },
+    {
+      "id": 63,
+      "titulo": "O Chamado",
+      "genero": "Terror",
+      "ano": 2002,
+      "nota": 7.1,
+      "sinopse": "Uma jornalista investiga uma fita de vídeo amaldiçoada que mata quem a assiste em sete dias.",
+      "capa": "https://picsum.photos/seed/ochamado/400/600",
+      "duracao": 115
+    },
+    {
+      "id": 64,
+      "titulo": "Annabelle",
+      "genero": "Terror",
+      "ano": 2014,
+      "nota": 5.4,
+      "sinopse": "Um casal percebe que a boneca de porcelana que ganharam carrega uma presença maligna.",
+      "capa": "https://picsum.photos/seed/annabelle/400/600",
+      "duracao": 99
+    },
+    {
+      "id": 65,
+      "titulo": "Sinistro",
+      "genero": "Terror",
+      "ano": 2012,
+      "nota": 6.8,
+      "sinopse": "Um escritor encontra filmes caseiros perturbadores no sótão de sua nova casa, ligados a uma série de mortes.",
+      "capa": "https://picsum.photos/seed/sinistro/400/600",
+      "duracao": 110
+    },
+    {
+      "id": 66,
+      "titulo": "Pânico",
+      "genero": "Terror",
+      "ano": 1996,
+      "nota": 7.4,
+      "sinopse": "Uma cidade pequena é aterrorizada por um assassino mascarado que segue as regras dos filmes de terror.",
+      "capa": "https://picsum.photos/seed/panico/400/600",
+      "duracao": 111
+    },
+    {
+      "id": 67,
+      "titulo": "Doutor Sono",
+      "genero": "Terror",
+      "ano": 2019,
+      "nota": 7.3,
+      "sinopse": "Anos após os eventos do Hotel Overlook, um homem com poderes psíquicos protege uma garota perseguida por um culto.",
+      "capa": "https://picsum.photos/seed/doutorsono/400/600",
+      "duracao": 152
+    },
+    {
+      "id": 68,
+      "titulo": "Jogos Mortais",
+      "genero": "Terror",
+      "ano": 2004,
+      "nota": 7.6,
+      "sinopse": "Duas pessoas acordam presas em um banheiro, forçadas a participar de um jogo mortal criado por um assassino enigmático.",
+      "capa": "https://picsum.photos/seed/jogosmortais/400/600",
+      "duracao": 103
+    },
+    {
+      "id": 69,
+      "titulo": "A Garota Infernal",
+      "genero": "Terror",
+      "ano": 2009,
+      "nota": 6,
+      "sinopse": "Após um ritual sair errado, uma adolescente passa a se alimentar dos colegas de escola.",
+      "capa": "https://picsum.photos/seed/agarotainfernal/400/600",
+      "duracao": 107
+    },
+    {
+      "id": 70,
+      "titulo": "Cidade de Deus",
+      "genero": "Drama",
+      "ano": 2002,
+      "nota": 8.6,
+      "sinopse": "Dois jovens de uma favela do Rio de Janeiro seguem caminhos opostos em meio à violência do crime organizado.",
+      "capa": "https://picsum.photos/seed/cidadededeus/400/600",
+      "duracao": 130
+    },
+    {
+      "id": 71,
+      "titulo": "O Poderoso Chefão",
+      "genero": "Drama",
+      "ano": 1972,
+      "nota": 9.2,
+      "sinopse": "O patriarca de uma família mafiosa nova-iorquina transfere gradualmente o controle do império para o filho mais novo.",
+      "capa": "https://picsum.photos/seed/opoderosochefao/400/600",
+      "duracao": 175
+    },
+    {
+      "id": 72,
+      "titulo": "Forrest Gump - O Contador de Histórias",
+      "genero": "Drama",
+      "ano": 1994,
+      "nota": 8.8,
+      "sinopse": "Um homem de bom coração e inteligência limitada atravessa décadas da história americana de forma extraordinária.",
+      "capa": "https://picsum.photos/seed/forrestgumpocontadordehistorias/400/600",
+      "duracao": 142
+    },
+    {
+      "id": 73,
+      "titulo": "Um Sonho de Liberdade",
+      "genero": "Drama",
+      "ano": 1994,
+      "nota": 9.3,
+      "sinopse": "Um banqueiro condenado injustamente constrói uma amizade duradoura durante anos em uma prisão brutal.",
+      "capa": "https://picsum.photos/seed/umsonhodeliberdade/400/600",
+      "duracao": 142
+    },
+    {
+      "id": 74,
+      "titulo": "A Lista de Schindler",
+      "genero": "Drama",
+      "ano": 1993,
+      "nota": 9,
+      "sinopse": "Um empresário alemão arrisca tudo para salvar a vida de mais de mil judeus durante o Holocausto.",
+      "capa": "https://picsum.photos/seed/alistadeschindler/400/600",
+      "duracao": 195
+    },
+    {
+      "id": 75,
+      "titulo": "Clube da Luta",
+      "genero": "Drama",
+      "ano": 1999,
+      "nota": 8.8,
+      "sinopse": "Um homem insone forma um clube clandestino de luta que sai do controle e revela segredos sobre si mesmo.",
+      "capa": "https://picsum.photos/seed/clubedaluta/400/600",
+      "duracao": 139
+    },
+    {
+      "id": 76,
+      "titulo": "Central do Brasil",
+      "genero": "Drama",
+      "ano": 1998,
+      "nota": 8,
+      "sinopse": "Uma ex-professora aposentada se vê obrigada a ajudar um menino a encontrar o pai pelo interior do Brasil.",
+      "capa": "https://picsum.photos/seed/centraldobrasil/400/600",
+      "duracao": 110
+    },
+    {
+      "id": 77,
+      "titulo": "Carandiru",
+      "genero": "Drama",
+      "ano": 2003,
+      "nota": 7.6,
+      "sinopse": "Um médico voluntário conhece as histórias dos detentos do maior presídio da América Latina antes de uma tragédia.",
+      "capa": "https://picsum.photos/seed/carandiru/400/600",
+      "duracao": 145
+    },
+    {
+      "id": 78,
+      "titulo": "Que Horas Ela Volta?",
+      "genero": "Drama",
+      "ano": 2015,
+      "nota": 7.6,
+      "sinopse": "Uma empregada doméstica vê sua relação com a família patroa mudar quando a filha vem morar em São Paulo.",
+      "capa": "https://picsum.photos/seed/quehoraselavolta/400/600",
+      "duracao": 113
+    },
+    {
+      "id": 79,
+      "titulo": "Bacurau",
+      "genero": "Drama",
+      "ano": 2019,
+      "nota": 7.5,
+      "sinopse": "Moradores de um vilarejo isolado do sertão percebem que sua cidade desapareceu dos mapas e enfrentam uma ameaça externa.",
+      "capa": "https://picsum.photos/seed/bacurau/400/600",
+      "duracao": 131
+    },
+    {
+      "id": 80,
+      "titulo": "Tropa de Elite",
+      "genero": "Drama",
+      "ano": 2007,
+      "nota": 8,
+      "sinopse": "Um capitão do BOPE precisa treinar um substituto enquanto enfrenta a corrupção e a violência do tráfico no Rio de Janeiro.",
+      "capa": "https://picsum.photos/seed/tropadeelite/400/600",
+      "duracao": 115
+    },
+    {
+      "id": 81,
+      "titulo": "Whiplash: Em Busca da Perfeição",
+      "genero": "Drama",
+      "ano": 2014,
+      "nota": 8.5,
+      "sinopse": "Um jovem baterista se submete aos métodos abusivos de um professor obcecado pela perfeição musical.",
+      "capa": "https://picsum.photos/seed/whiplashembuscadaperfeicao/400/600",
+      "duracao": 107
+    },
+    {
+      "id": 82,
+      "titulo": "O Lutador",
+      "genero": "Drama",
+      "ano": 2008,
+      "nota": 7.9,
+      "sinopse": "Um lutador de wrestling decadente tenta reconstruir a vida pessoal enquanto enfrenta problemas de saúde.",
+      "capa": "https://picsum.photos/seed/olutador/400/600",
+      "duracao": 109
+    },
+    {
+      "id": 83,
+      "titulo": "Boyhood: Da Infância à Juventude",
+      "genero": "Drama",
+      "ano": 2014,
+      "nota": 7.9,
+      "sinopse": "O filme acompanha o crescimento de um garoto ao longo de doze anos, filmado com o mesmo elenco.",
+      "capa": "https://picsum.photos/seed/boyhooddainfanciaajuventude/400/600",
+      "duracao": 165
+    },
+    {
+      "id": 84,
+      "titulo": "Birdman",
+      "genero": "Drama",
+      "ano": 2014,
+      "nota": 7.7,
+      "sinopse": "Um ator famoso por interpretar um super-herói tenta reconquistar a credibilidade artística com uma peça na Broadway.",
+      "capa": "https://picsum.photos/seed/birdman/400/600",
+      "duracao": 119
+    },
+    {
+      "id": 85,
+      "titulo": "Manchester à Beira-Mar",
+      "genero": "Drama",
+      "ano": 2016,
+      "nota": 7.8,
+      "sinopse": "Um homem retorna à cidade natal para cuidar do sobrinho após a morte do irmão e revisita um passado doloroso.",
+      "capa": "https://picsum.photos/seed/manchesterabeiramar/400/600",
+      "duracao": 137
+    },
+    {
+      "id": 86,
+      "titulo": "Moonlight: Sob a Luz do Luar",
+      "genero": "Drama",
+      "ano": 2016,
+      "nota": 7.4,
+      "sinopse": "O filme acompanha três fases da vida de um homem negro gay enquanto ele descobre sua identidade.",
+      "capa": "https://picsum.photos/seed/moonlightsobaluzdoluar/400/600",
+      "duracao": 111
+    },
+    {
+      "id": 87,
+      "titulo": "Coringa",
+      "genero": "Drama",
+      "ano": 2019,
+      "nota": 8.4,
+      "sinopse": "Um comediante fracassado e marginalizado por Gotham City mergulha em uma espiral de violência e caos.",
+      "capa": "https://picsum.photos/seed/coringa/400/600",
+      "duracao": 122
+    },
+    {
+      "id": 88,
+      "titulo": "Capitão Fantástico",
+      "genero": "Drama",
+      "ano": 2016,
+      "nota": 7.9,
+      "sinopse": "Um pai cria os filhos isolado na floresta com uma educação radical e precisa reintegrá-los à sociedade.",
+      "capa": "https://picsum.photos/seed/capitaofantastico/400/600",
+      "duracao": 118
+    },
+    {
+      "id": 89,
+      "titulo": "O Curioso Caso de Benjamin Button",
+      "genero": "Drama",
+      "ano": 2008,
+      "nota": 7.8,
+      "sinopse": "Um homem nasce com a aparência de um idoso e envelhece ao contrário ao longo da vida.",
+      "capa": "https://picsum.photos/seed/ocuriosocasodebenjaminbutton/400/600",
+      "duracao": 166
+    },
+    {
+      "id": 90,
+      "titulo": "Três Anúncios para um Crime",
+      "genero": "Drama",
+      "ano": 2017,
+      "nota": 8.1,
+      "sinopse": "Uma mãe enfurecida com a falta de avanços na investigação da filha aluga três outdoors para cobrar a polícia local.",
+      "capa": "https://picsum.photos/seed/tresanunciosparaumcrime/400/600",
+      "duracao": 115
+    },
+    {
+      "id": 91,
+      "titulo": "A Vida É Bela",
+      "genero": "Drama",
+      "ano": 1997,
+      "nota": 8.6,
+      "sinopse": "Um pai usa a imaginação para proteger o filho do horror de um campo de concentração nazista.",
+      "capa": "https://picsum.photos/seed/avidaebela/400/600",
+      "duracao": 116
+    },
+    {
+      "id": 92,
+      "titulo": "Matrix",
+      "genero": "Ficção Científica",
+      "ano": 1999,
+      "nota": 8.7,
+      "sinopse": "Um programador descobre que a realidade é uma simulação controlada por máquinas e se junta a uma resistência humana.",
+      "capa": "https://picsum.photos/seed/matrix/400/600",
+      "duracao": 136
+    },
+    {
+      "id": 93,
+      "titulo": "Interestelar",
+      "genero": "Ficção Científica",
+      "ano": 2014,
+      "nota": 8.7,
+      "sinopse": "Um grupo de astronautas atravessa um buraco de minhoca em busca de um novo lar para a humanidade.",
+      "capa": "https://picsum.photos/seed/interestelar/400/600",
+      "duracao": 169
+    },
+    {
+      "id": 94,
+      "titulo": "Blade Runner 2049",
+      "genero": "Ficção Científica",
+      "ano": 2017,
+      "nota": 8,
+      "sinopse": "Um agente especializado em caçar replicantes descobre um segredo capaz de mudar a sociedade para sempre.",
+      "capa": "https://picsum.photos/seed/bladerunner2049/400/600",
+      "duracao": 164
+    },
+    {
+      "id": 95,
+      "titulo": "Duna",
+      "genero": "Ficção Científica",
+      "ano": 2021,
+      "nota": 8,
+      "sinopse": "O herdeiro de uma casa nobre se vê no centro de uma disputa por um planeta desértico rico em uma substância valiosa.",
+      "capa": "https://picsum.photos/seed/duna/400/600",
+      "duracao": 155
+    },
+    {
+      "id": 96,
+      "titulo": "A Origem",
+      "genero": "Ficção Científica",
+      "ano": 2010,
+      "nota": 8.8,
+      "sinopse": "Um ladrão especializado em roubar segredos através de sonhos recebe a missão de plantar uma ideia na mente de alguém.",
+      "capa": "https://picsum.photos/seed/aorigem/400/600",
+      "duracao": 148
+    },
+    {
+      "id": 97,
+      "titulo": "De Volta para o Futuro",
+      "genero": "Ficção Científica",
+      "ano": 1985,
+      "nota": 8.5,
+      "sinopse": "Um adolescente é enviado acidentalmente trinta anos no passado em um carro modificado por um cientista excêntrico.",
+      "capa": "https://picsum.photos/seed/devoltaparaofuturo/400/600",
+      "duracao": 116
+    },
+    {
+      "id": 98,
+      "titulo": "Star Wars: Uma Nova Esperança",
+      "genero": "Ficção Científica",
+      "ano": 1977,
+      "nota": 8.6,
+      "sinopse": "Um jovem fazendeiro se junta a rebeldes para resgatar uma princesa e destruir uma arma capaz de aniquilar planetas.",
+      "capa": "https://picsum.photos/seed/starwarsumanovaesperanca/400/600",
+      "duracao": 121
+    },
+    {
+      "id": 99,
+      "titulo": "Alien, o Oitavo Passageiro",
+      "genero": "Ficção Científica",
+      "ano": 1979,
+      "nota": 8.4,
+      "sinopse": "A tripulação de uma nave de carga é caçada por uma criatura hostil que embarcou sem ser percebida.",
+      "capa": "https://picsum.photos/seed/alienooitavopassageiro/400/600",
+      "duracao": 117
+    },
+    {
+      "id": 100,
+      "titulo": "E.T. - O Extraterrestre",
+      "genero": "Ficção Científica",
+      "ano": 1982,
+      "nota": 7.9,
+      "sinopse": "Um garoto esconde e protege um alienígena perdido na Terra enquanto tenta ajudá-lo a voltar para casa.",
+      "capa": "https://picsum.photos/seed/etoextraterrestre/400/600",
+      "duracao": 115
+    },
+    {
+      "id": 101,
+      "titulo": "Gravidade",
+      "genero": "Ficção Científica",
+      "ano": 2013,
+      "nota": 7.7,
+      "sinopse": "Dois astronautas lutam pela sobrevivência após um acidente destruir sua nave e isolá-los no espaço.",
+      "capa": "https://picsum.photos/seed/gravidade/400/600",
+      "duracao": 91
+    },
+    {
+      "id": 102,
+      "titulo": "Ex Machina: Instinto Artificial",
+      "genero": "Ficção Científica",
+      "ano": 2014,
+      "nota": 7.7,
+      "sinopse": "Um programador é convidado a avaliar a consciência de uma inteligência artificial extremamente sofisticada.",
+      "capa": "https://picsum.photos/seed/exmachinainstintoartificial/400/600",
+      "duracao": 108
+    },
+    {
+      "id": 103,
+      "titulo": "Edge of Tomorrow: Sem Amanhã",
+      "genero": "Ficção Científica",
+      "ano": 2014,
+      "nota": 7.9,
+      "sinopse": "Um soldado fica preso em um loop temporal durante uma invasão alienígena e revive o mesmo dia repetidamente.",
+      "capa": "https://picsum.photos/seed/edgeoftomorrowsemamanha/400/600",
+      "duracao": 113
+    },
+    {
+      "id": 104,
+      "titulo": "A Chegada",
+      "genero": "Ficção Científica",
+      "ano": 2016,
+      "nota": 7.9,
+      "sinopse": "Uma linguista é convocada para decifrar a comunicação de naves alienígenas que pousaram ao redor do mundo.",
+      "capa": "https://picsum.photos/seed/achegada/400/600",
+      "duracao": 116
+    },
+    {
+      "id": 105,
+      "titulo": "Eu, Robô",
+      "genero": "Ficção Científica",
+      "ano": 2004,
+      "nota": 7.1,
+      "sinopse": "Um detetive cético investiga um possível assassinato cometido por um robô em um futuro dominado pela inteligência artificial.",
+      "capa": "https://picsum.photos/seed/eurobo/400/600",
+      "duracao": 115
+    },
+    {
+      "id": 106,
+      "titulo": "Homem de Ferro",
+      "genero": "Ficção Científica",
+      "ano": 2008,
+      "nota": 7.9,
+      "sinopse": "Um industrial bilionário cria uma armadura tecnológica para corrigir os erros do próprio negócio de armas.",
+      "capa": "https://picsum.photos/seed/homemdeferro/400/600",
+      "duracao": 126
+    },
+    {
+      "id": 107,
+      "titulo": "Jogos Vorazes",
+      "genero": "Ficção Científica",
+      "ano": 2012,
+      "nota": 7.2,
+      "sinopse": "Em um futuro distópico, uma jovem se voluntaria para participar de um torneio mortal televisionado no lugar da irmã.",
+      "capa": "https://picsum.photos/seed/jogosvorazes/400/600",
+      "duracao": 142
+    },
+    {
+      "id": 108,
+      "titulo": "Divergente",
+      "genero": "Ficção Científica",
+      "ano": 2014,
+      "nota": 6.6,
+      "sinopse": "Em uma sociedade dividida em facções, uma jovem descobre que não se encaixa em nenhuma categoria definida.",
+      "capa": "https://picsum.photos/seed/divergente/400/600",
+      "duracao": 139
+    },
+    {
+      "id": 109,
+      "titulo": "Logan",
+      "genero": "Ficção Científica",
+      "ano": 2017,
+      "nota": 8.1,
+      "sinopse": "Um mutante envelhecido protege uma garota com poderes semelhantes aos seus em um futuro sombrio para os mutantes.",
+      "capa": "https://picsum.photos/seed/logan/400/600",
+      "duracao": 137
+    },
+    {
+      "id": 110,
+      "titulo": "Looper - Assassinos do Futuro",
+      "genero": "Ficção Científica",
+      "ano": 2012,
+      "nota": 7.4,
+      "sinopse": "Um assassino do futuro precisa eliminar sua própria versão mais velha enviada de volta no tempo.",
+      "capa": "https://picsum.photos/seed/looperassassinosdofuturo/400/600",
+      "duracao": 119
+    },
+    {
+      "id": 111,
+      "titulo": "Elysium",
+      "genero": "Ficção Científica",
+      "ano": 2013,
+      "nota": 6.6,
+      "sinopse": "Em um futuro desigual, um operário tenta chegar a uma estação espacial reservada apenas para os mais ricos.",
+      "capa": "https://picsum.photos/seed/elysium/400/600",
+      "duracao": 109
+    },
+    {
+      "id": 112,
+      "titulo": "Titanic",
+      "genero": "Romance",
+      "ano": 1997,
+      "nota": 7.9,
+      "sinopse": "Um artista pobre e uma jovem de classe alta se apaixonam a bordo do navio mais famoso da história.",
+      "capa": "https://picsum.photos/seed/titanic/400/600",
+      "duracao": 195
+    },
+    {
+      "id": 113,
+      "titulo": "Diário de uma Paixão",
+      "genero": "Romance",
+      "ano": 2004,
+      "nota": 7.8,
+      "sinopse": "Um homem lê para uma mulher com a memória perdida a história de um amor de juventude que viveram décadas atrás.",
+      "capa": "https://picsum.photos/seed/diariodeumapaixao/400/600",
+      "duracao": 123
+    },
+    {
+      "id": 114,
+      "titulo": "Orgulho e Preconceito",
+      "genero": "Romance",
+      "ano": 2005,
+      "nota": 7.8,
+      "sinopse": "Uma jovem de espírito independente entra em conflito e, aos poucos, se apaixona por um aristocrata orgulhoso.",
+      "capa": "https://picsum.photos/seed/orgulhoepreconceito/400/600",
+      "duracao": 129
+    },
+    {
+      "id": 115,
+      "titulo": "La La Land: Cantando Estações",
+      "genero": "Romance",
+      "ano": 2016,
+      "nota": 8,
+      "sinopse": "Uma atriz e um pianista de jazz se apaixonam enquanto perseguem seus sonhos artísticos em Los Angeles.",
+      "capa": "https://picsum.photos/seed/lalalandcantandoestacoes/400/600",
+      "duracao": 128
+    },
+    {
+      "id": 116,
+      "titulo": "Como Eu Era Antes de Você",
+      "genero": "Romance",
+      "ano": 2016,
+      "nota": 7.4,
+      "sinopse": "Uma jovem se torna cuidadora de um homem que ficou paralítico e os dois desenvolvem um vínculo inesperado.",
+      "capa": "https://picsum.photos/seed/comoeueraantesdevoce/400/600",
+      "duracao": 110
+    },
+    {
+      "id": 117,
+      "titulo": "500 Dias com Ela",
+      "genero": "Romance",
+      "ano": 2009,
+      "nota": 7.7,
+      "sinopse": "Um homem relembra os altos e baixos de um relacionamento que não terminou como ele esperava.",
+      "capa": "https://picsum.photos/seed/500diascomela/400/600",
+      "duracao": 95
+    },
+    {
+      "id": 118,
+      "titulo": "Simplesmente Amor",
+      "genero": "Romance",
+      "ano": 2003,
+      "nota": 7.6,
+      "sinopse": "Diversas histórias de amor entrelaçadas se desenrolam em Londres no período que antecede o Natal.",
+      "capa": "https://picsum.photos/seed/simplesmenteamor/400/600",
+      "duracao": 135
+    },
+    {
+      "id": 119,
+      "titulo": "Antes do Amanhecer",
+      "genero": "Romance",
+      "ano": 1995,
+      "nota": 8.1,
+      "sinopse": "Dois estranhos se conhecem em um trem e decidem passar juntos uma única noite caminhando por Viena.",
+      "capa": "https://picsum.photos/seed/antesdoamanhecer/400/600",
+      "duracao": 101
+    },
+    {
+      "id": 120,
+      "titulo": "A Culpa é das Estrelas",
+      "genero": "Romance",
+      "ano": 2014,
+      "nota": 7.7,
+      "sinopse": "Dois adolescentes com câncer se apaixonam enquanto enfrentam juntos os desafios da doença.",
+      "capa": "https://picsum.photos/seed/aculpaedasestrelas/400/600",
+      "duracao": 126
+    },
+    {
+      "id": 121,
+      "titulo": "O Diário de Bridget Jones",
+      "genero": "Romance",
+      "ano": 2001,
+      "nota": 6.7,
+      "sinopse": "Uma mulher decidida a mudar de vida registra em um diário suas confusões amorosas e profissionais.",
+      "capa": "https://picsum.photos/seed/odiariodebridgetjones/400/600",
+      "duracao": 97
+    },
+    {
+      "id": 122,
+      "titulo": "Cinquenta Tons de Cinza",
+      "genero": "Romance",
+      "ano": 2015,
+      "nota": 4.2,
+      "sinopse": "Uma estudante se envolve com um empresário misterioso que introduz a ela um mundo de desejos pouco convencionais.",
+      "capa": "https://picsum.photos/seed/cinquentatonsdecinza/400/600",
+      "duracao": 125
+    },
+    {
+      "id": 123,
+      "titulo": "O Lago dos Sonhos",
+      "genero": "Romance",
+      "ano": 2006,
+      "nota": 6.7,
+      "sinopse": "Dois moradores de épocas diferentes trocam cartas através de uma caixa de correio mágica ligada à mesma casa.",
+      "capa": "https://picsum.photos/seed/olagodossonhos/400/600",
+      "duracao": 99
+    },
+    {
+      "id": 124,
+      "titulo": "Simplesmente Acontece",
+      "genero": "Romance",
+      "ano": 2011,
+      "nota": 7.4,
+      "sinopse": "Um homem recém-divorciado recebe lições de sedução de um conquistador experiente e reaprende a se relacionar.",
+      "capa": "https://picsum.photos/seed/simplesmenteacontece/400/600",
+      "duracao": 118
+    },
+    {
+      "id": 125,
+      "titulo": "Music e Letra",
+      "genero": "Romance",
+      "ano": 2007,
+      "nota": 6.6,
+      "sinopse": "Um cantor decadente se une a uma jovem talentosa para compor a canção que pode reerguer sua carreira.",
+      "capa": "https://picsum.photos/seed/musiceletra/400/600",
+      "duracao": 96
+    },
+    {
+      "id": 126,
+      "titulo": "Se7en - Os Sete Crimes Capitais",
+      "genero": "Suspense",
+      "ano": 1995,
+      "nota": 8.6,
+      "sinopse": "Dois detetives investigam uma série de assassinatos brutais inspirados nos sete pecados capitais.",
+      "capa": "https://picsum.photos/seed/se7enossetecrimescapitais/400/600",
+      "duracao": 127
+    },
+    {
+      "id": 127,
+      "titulo": "O Silêncio dos Inocentes",
+      "genero": "Suspense",
+      "ano": 1991,
+      "nota": 8.6,
+      "sinopse": "Uma agente do FBI busca a ajuda de um assassino brilhante e perigoso para capturar outro serial killer.",
+      "capa": "https://picsum.photos/seed/osilenciodosinocentes/400/600",
+      "duracao": 118
+    },
+    {
+      "id": 128,
+      "titulo": "Garota Exemplar",
+      "genero": "Suspense",
+      "ano": 2014,
+      "nota": 8.1,
+      "sinopse": "O desaparecimento repentino de uma mulher faz seu marido se tornar o principal suspeito de um crime.",
+      "capa": "https://picsum.photos/seed/garotaexemplar/400/600",
+      "duracao": 149
+    },
+    {
+      "id": 129,
+      "titulo": "Premonição",
+      "genero": "Suspense",
+      "ano": 2000,
+      "nota": 6.7,
+      "sinopse": "Um grupo de jovens escapa de um acidente fatal graças a uma visão, mas a morte parece persegui-los um a um.",
+      "capa": "https://picsum.photos/seed/premonicao/400/600",
+      "duracao": 98
+    },
+    {
+      "id": 130,
+      "titulo": "Psicose",
+      "genero": "Suspense",
+      "ano": 1960,
+      "nota": 8.5,
+      "sinopse": "Uma mulher foragida se hospeda em um motel isolado administrado por um jovem com uma relação perturbadora com a mãe.",
+      "capa": "https://picsum.photos/seed/psicose/400/600",
+      "duracao": 109
+    },
+    {
+      "id": 131,
+      "titulo": "O Sexto Sentido",
+      "genero": "Suspense",
+      "ano": 1999,
+      "nota": 8.1,
+      "sinopse": "Um psicólogo infantil tenta ajudar um garoto perturbado que afirma conseguir ver pessoas mortas.",
+      "capa": "https://picsum.photos/seed/osextosentido/400/600",
+      "duracao": 107
+    },
+    {
+      "id": 132,
+      "titulo": "Oldboy",
+      "genero": "Suspense",
+      "ano": 2003,
+      "nota": 8.4,
+      "sinopse": "Um homem é mantido preso por quinze anos sem explicação e, ao ser solto, busca descobrir quem o sequestrou e por quê.",
+      "capa": "https://picsum.photos/seed/oldboy/400/600",
+      "duracao": 120
+    },
+    {
+      "id": 133,
+      "titulo": "Prisioneiros",
+      "genero": "Suspense",
+      "ano": 2013,
+      "nota": 8.1,
+      "sinopse": "Um pai desesperado toma a investigação em suas próprias mãos após o sequestro da filha e de uma amiga.",
+      "capa": "https://picsum.photos/seed/prisioneiros/400/600",
+      "duracao": 153
+    },
+    {
+      "id": 134,
+      "titulo": "Parasita",
+      "genero": "Suspense",
+      "ano": 2019,
+      "nota": 8.6,
+      "sinopse": "Uma família pobre se infiltra gradualmente na vida de uma família rica, gerando consequências imprevisíveis.",
+      "capa": "https://picsum.photos/seed/parasita/400/600",
+      "duracao": 132
+    },
+    {
+      "id": 135,
+      "titulo": "A Ilha do Medo",
+      "genero": "Suspense",
+      "ano": 2010,
+      "nota": 8.2,
+      "sinopse": "Dois investigadores chegam a uma instituição psiquiátrica isolada para procurar uma paciente desaparecida.",
+      "capa": "https://picsum.photos/seed/ailhadomedo/400/600",
+      "duracao": 138
+    },
+    {
+      "id": 136,
+      "titulo": "Os Suspeitos",
+      "genero": "Suspense",
+      "ano": 1995,
+      "nota": 8.5,
+      "sinopse": "Um sobrevivente conta à polícia a história de um golpe que terminou em uma explosão e múltiplas mortes.",
+      "capa": "https://picsum.photos/seed/ossuspeitos/400/600",
+      "duracao": 106
+    },
+    {
+      "id": 137,
+      "titulo": "O Telefone Preto",
+      "genero": "Suspense",
+      "ano": 2021,
+      "nota": 6.8,
+      "sinopse": "Um garoto sequestrado por um homem misterioso recebe ligações de um telefone desconectado vindas das vítimas anteriores.",
+      "capa": "https://picsum.photos/seed/otelefonepreto/400/600",
+      "duracao": 102
+    },
+    {
+      "id": 138,
+      "titulo": "A Garota no Trem",
+      "genero": "Suspense",
+      "ano": 2016,
+      "nota": 6.5,
+      "sinopse": "Uma mulher se envolve na investigação de um desaparecimento que observa diariamente pela janela do trem.",
+      "capa": "https://picsum.photos/seed/agarotanotrem/400/600",
+      "duracao": 112
+    },
+    {
+      "id": 139,
+      "titulo": "Zodíaco",
+      "genero": "Suspense",
+      "ano": 2007,
+      "nota": 7.7,
+      "sinopse": "Um cartunista de jornal se obceca em desvendar a identidade de um assassino em série que aterroriza a Califórnia.",
+      "capa": "https://picsum.photos/seed/zodiaco/400/600",
+      "duracao": 157
+    },
+    {
+      "id": 140,
+      "titulo": "Doze Homens e Uma Sentença",
+      "genero": "Suspense",
+      "ano": 1957,
+      "nota": 8.9,
+      "sinopse": "Doze jurados debatem o destino de um réu acusado de homicídio enquanto dúvidas começam a surgir.",
+      "capa": "https://picsum.photos/seed/dozehomenseumasentenca/400/600",
+      "duracao": 96
+    },
+    {
+      "id": 141,
+      "titulo": "Match Point",
+      "genero": "Suspense",
+      "ano": 2005,
+      "nota": 7.6,
+      "sinopse": "Um ex-tenista busca ascensão social em Londres, mas um caso extraconjugal ameaça destruir sua vida perfeita.",
+      "capa": "https://picsum.photos/seed/matchpoint/400/600",
+      "duracao": 124
+    },
+    {
+      "id": 142,
+      "titulo": "Plano de Voo",
+      "genero": "Suspense",
+      "ano": 2005,
+      "nota": 6.4,
+      "sinopse": "Uma mulher acorda em pleno voo e descobre que sua filha desapareceu sem deixar nenhum rastro.",
+      "capa": "https://picsum.photos/seed/planodevoo/400/600",
+      "duracao": 98
+    },
+    {
+      "id": 143,
+      "titulo": "A Bruxa de Blair",
+      "genero": "Suspense",
+      "ano": 1999,
+      "nota": 6.5,
+      "sinopse": "Três estudantes de cinema desaparecem na floresta enquanto investigam a lenda de uma bruxa local.",
+      "capa": "https://picsum.photos/seed/abruxadeblair/400/600",
+      "duracao": 81
+    },
+    {
+      "id": 144,
+      "titulo": "Harry Potter e a Pedra Filosofal",
+      "genero": "Fantasia",
+      "ano": 2001,
+      "nota": 7.6,
+      "sinopse": "Um garoto descobre ser bruxo no dia de seu aniversário e ingressa em uma escola de magia e feitiçaria.",
+      "capa": "https://picsum.photos/seed/harrypottereapedrafilosofal/400/600",
+      "duracao": 152
+    },
+    {
+      "id": 145,
+      "titulo": "Harry Potter e o Prisioneiro de Azkaban",
+      "genero": "Fantasia",
+      "ano": 2004,
+      "nota": 7.9,
+      "sinopse": "Um jovem bruxo enfrenta a ameaça de um perigoso fugitivo enquanto descobre segredos sobre o próprio passado.",
+      "capa": "https://picsum.photos/seed/harrypottereoprisioneirodeazkaban/400/600",
+      "duracao": 142
+    },
+    {
+      "id": 146,
+      "titulo": "As Crônicas de Nárnia: O Leão, a Feiticeira e o Guarda-Roupa",
+      "genero": "Fantasia",
+      "ano": 2005,
+      "nota": 6.9,
+      "sinopse": "Quatro irmãos atravessam um guarda-roupa mágico e chegam a um reino governado por uma feiticeira tirana.",
+      "capa": "https://picsum.photos/seed/ascronicasdenarniaoleaoafeiticeiraeoguardaroupa/400/600",
+      "duracao": 143
+    },
+    {
+      "id": 147,
+      "titulo": "Stardust - O Mistério da Estrela",
+      "genero": "Fantasia",
+      "ano": 2007,
+      "nota": 7.6,
+      "sinopse": "Um jovem atravessa o muro entre seu vilarejo e um reino mágico em busca de uma estrela caída.",
+      "capa": "https://picsum.photos/seed/stardustomisteriodaestrela/400/600",
+      "duracao": 127
+    },
+    {
+      "id": 148,
+      "titulo": "O Labirinto do Fauno",
+      "genero": "Fantasia",
+      "ano": 2006,
+      "nota": 8.2,
+      "sinopse": "Uma menina descobre um labirinto mágico e um fauno que lhe atribui três tarefas perigosas durante a Guerra Civil Espanhola.",
+      "capa": "https://picsum.photos/seed/olabirintodofauno/400/600",
+      "duracao": 118
+    },
+    {
+      "id": 149,
+      "titulo": "Eduardo Mãos de Tesoura",
+      "genero": "Fantasia",
+      "ano": 1990,
+      "nota": 7.9,
+      "sinopse": "Um inventor cria um jovem com tesouras no lugar das mãos, que aprende a conviver com uma comunidade suburbana.",
+      "capa": "https://picsum.photos/seed/eduardomaosdetesoura/400/600",
+      "duracao": 105
+    },
+    {
+      "id": 150,
+      "titulo": "A Princesa Prometida",
+      "genero": "Fantasia",
+      "ano": 1987,
+      "nota": 8,
+      "sinopse": "Um avô conta ao neto doente uma história de aventura, amor e vingança em um reino fictício.",
+      "capa": "https://picsum.photos/seed/aprincesaprometida/400/600",
+      "duracao": 98
+    },
+    {
+      "id": 151,
+      "titulo": "Coraline e o Mundo Secreto",
+      "genero": "Fantasia",
+      "ano": 2009,
+      "nota": 7.7,
+      "sinopse": "Uma garota descobre uma porta secreta que leva a um mundo paralelo e aparentemente perfeito.",
+      "capa": "https://picsum.photos/seed/coralineeomundosecreto/400/600",
+      "duracao": 100
+    },
+    {
+      "id": 152,
+      "titulo": "O Grande e Poderoso Oz",
+      "genero": "Fantasia",
+      "ano": 2013,
+      "nota": 6.3,
+      "sinopse": "Um mágico de circo é transportado para a Terra de Oz, onde é confundido com o profeta esperado para salvar o reino.",
+      "capa": "https://picsum.photos/seed/ograndeepoderosooz/400/600",
+      "duracao": 130
+    },
+    {
+      "id": 153,
+      "titulo": "Encantada",
+      "genero": "Fantasia",
+      "ano": 2007,
+      "nota": 6.9,
+      "sinopse": "Uma princesa de um reino animado é enviada para a Nova York real, onde precisa se adaptar à vida fora dos contos de fadas.",
+      "capa": "https://picsum.photos/seed/encantada/400/600",
+      "duracao": 107
+    },
+    {
+      "id": 154,
+      "titulo": "Maléfica",
+      "genero": "Fantasia",
+      "ano": 2014,
+      "nota": 7,
+      "sinopse": "A história de uma fada poderosa traída é recontada sob uma nova perspectiva sobre amor e vingança.",
+      "capa": "https://picsum.photos/seed/malefica/400/600",
+      "duracao": 97
+    },
+    {
+      "id": 155,
+      "titulo": "A Bela e a Fera",
+      "genero": "Fantasia",
+      "ano": 2017,
+      "nota": 7.1,
+      "sinopse": "Uma jovem se oferece para viver no lugar do pai como prisioneira de uma fera amaldiçoada em um castelo encantado.",
+      "capa": "https://picsum.photos/seed/abelaeafera/400/600",
+      "duracao": 129
+    },
+    {
+      "id": 156,
+      "titulo": "Jumanji",
+      "genero": "Fantasia",
+      "ano": 1995,
+      "nota": 6.9,
+      "sinopse": "Um tabuleiro de jogo mágico liberta perigos da selva diretamente na vida real de quem o joga.",
+      "capa": "https://picsum.photos/seed/jumanji/400/600",
+      "duracao": 104
+    },
+    {
+      "id": 157,
+      "titulo": "O Mágico de Oz",
+      "genero": "Fantasia",
+      "ano": 1939,
+      "nota": 8,
+      "sinopse": "Um furacão leva uma garota a uma terra mágica onde ela precisa encontrar o caminho de volta para casa.",
+      "capa": "https://picsum.photos/seed/omagicodeoz/400/600",
+      "duracao": 102
+    },
+    {
+      "id": 158,
+      "titulo": "Toy Story",
+      "genero": "Animação",
+      "ano": 1995,
+      "nota": 8.3,
+      "sinopse": "Os brinquedos de um garoto ganham vida quando ele não está por perto e precisam lidar com a chegada de um novo brinquedo.",
+      "capa": "https://picsum.photos/seed/toystory/400/600",
+      "duracao": 81
+    },
+    {
+      "id": 159,
+      "titulo": "Procurando Nemo",
+      "genero": "Animação",
+      "ano": 2003,
+      "nota": 8.2,
+      "sinopse": "Um peixe-palhaço atravessa o oceano em busca do filho que foi capturado por mergulhadores.",
+      "capa": "https://picsum.photos/seed/procurandonemo/400/600",
+      "duracao": 100
+    },
+    {
+      "id": 160,
+      "titulo": "Up - Altas Aventuras",
+      "genero": "Animação",
+      "ano": 2009,
+      "nota": 8.3,
+      "sinopse": "Um viúvo amarra milhares de balões à própria casa para realizar o sonho de viajar com a falecida esposa.",
+      "capa": "https://picsum.photos/seed/upaltasaventuras/400/600",
+      "duracao": 96
+    },
+    {
+      "id": 161,
+      "titulo": "WALL-E",
+      "genero": "Animação",
+      "ano": 2008,
+      "nota": 8.4,
+      "sinopse": "Um robô solitário encarregado de limpar a Terra abandonada encontra companhia em outra máquina vinda do espaço.",
+      "capa": "https://picsum.photos/seed/walle/400/600",
+      "duracao": 98
+    },
+    {
+      "id": 162,
+      "titulo": "Divertida Mente",
+      "genero": "Animação",
+      "ano": 2015,
+      "nota": 8.1,
+      "sinopse": "As emoções de uma garota tentam guiá-la através de uma difícil mudança de cidade e de fase da vida.",
+      "capa": "https://picsum.photos/seed/divertidamente/400/600",
+      "duracao": 95
+    },
+    {
+      "id": 163,
+      "titulo": "Shrek",
+      "genero": "Animação",
+      "ano": 2001,
+      "nota": 7.9,
+      "sinopse": "Um ogro mal-humorado precisa resgatar uma princesa para reaver seu pântano tomado por criaturas de contos de fadas.",
+      "capa": "https://picsum.photos/seed/shrek/400/600",
+      "duracao": 90
+    },
+    {
+      "id": 164,
+      "titulo": "Como Treinar o Seu Dragão",
+      "genero": "Animação",
+      "ano": 2010,
+      "nota": 8.1,
+      "sinopse": "Um jovem viking forma uma amizade improvável com um dragão que deveria ser seu inimigo.",
+      "capa": "https://picsum.photos/seed/comotreinaroseudragao/400/600",
+      "duracao": 98
+    },
+    {
+      "id": 165,
+      "titulo": "Zootopia: Essa Cidade é Selvagem",
+      "genero": "Animação",
+      "ano": 2016,
+      "nota": 8,
+      "sinopse": "Uma coelha decidida a ser policial se une a uma raposa trapaceira para resolver um caso na cidade dos animais.",
+      "capa": "https://picsum.photos/seed/zootopiaessacidadeeselvagem/400/600",
+      "duracao": 108
+    },
+    {
+      "id": 166,
+      "titulo": "Coco",
+      "genero": "Animação",
+      "ano": 2017,
+      "nota": 8.4,
+      "sinopse": "Um garoto apaixonado por música é transportado para a Terra dos Mortos durante o Dia de Finados.",
+      "capa": "https://picsum.photos/seed/coco/400/600",
+      "duracao": 105
+    },
+    {
+      "id": 167,
+      "titulo": "Moana: Um Mar de Aventuras",
+      "genero": "Animação",
+      "ano": 2016,
+      "nota": 7.6,
+      "sinopse": "Uma jovem navegadora parte em uma jornada pelo oceano para salvar sua ilha com a ajuda de um semideus.",
+      "capa": "https://picsum.photos/seed/moanaummardeaventuras/400/600",
+      "duracao": 107
+    },
+    {
+      "id": 168,
+      "titulo": "O Rei Leão",
+      "genero": "Animação",
+      "ano": 1994,
+      "nota": 8.5,
+      "sinopse": "Um jovem leão foge do próprio reino após a morte do pai e precisa decidir se voltará para reivindicar seu lugar.",
+      "capa": "https://picsum.photos/seed/oreileao/400/600",
+      "duracao": 88
+    },
+    {
+      "id": 169,
+      "titulo": "Frozen: Uma Aventura Congelante",
+      "genero": "Animação",
+      "ano": 2013,
+      "nota": 7.4,
+      "sinopse": "Uma princesa parte em busca da irmã, cujos poderes gelados acidentalmente condenaram o reino a um inverno eterno.",
+      "capa": "https://picsum.photos/seed/frozenumaaventuracongelante/400/600",
+      "duracao": 102
+    },
+    {
+      "id": 170,
+      "titulo": "A Família Addams",
+      "genero": "Animação",
+      "ano": 2019,
+      "nota": 6.2,
+      "sinopse": "Uma família peculiar e macabra precisa proteger sua mansão de uma apresentadora de TV mal-intencionada.",
+      "capa": "https://picsum.photos/seed/afamiliaaddams/400/600",
+      "duracao": 87
+    },
+    {
+      "id": 171,
+      "titulo": "Spider-Man: No Aranhaverso",
+      "genero": "Animação",
+      "ano": 2018,
+      "nota": 8.4,
+      "sinopse": "Um adolescente do Brooklyn descobre que existem múltiplos universos com diferentes versões do Homem-Aranha.",
+      "capa": "https://picsum.photos/seed/spidermannoaranhaverso/400/600",
+      "duracao": 117
+    },
+    {
+      "id": 172,
+      "titulo": "Kung Fu Panda",
+      "genero": "Animação",
+      "ano": 2008,
+      "nota": 7.6,
+      "sinopse": "Um panda desajeitado e fã de artes marciais é escolhido inesperadamente como o guerreiro lendário que protegerá o vale.",
+      "capa": "https://picsum.photos/seed/kungfupanda/400/600",
+      "duracao": 92
+    },
+    {
+      "id": 173,
+      "titulo": "Os Incríveis",
+      "genero": "Animação",
+      "ano": 2004,
+      "nota": 8,
+      "sinopse": "Uma família de super-heróis aposentados precisa voltar à ativa para enfrentar um vilão vingativo.",
+      "capa": "https://picsum.photos/seed/osincriveis/400/600",
+      "duracao": 115
+    },
+    {
+      "id": 174,
+      "titulo": "Pulp Fiction: Tempo de Violência",
+      "genero": "Crime",
+      "ano": 1994,
+      "nota": 8.9,
+      "sinopse": "As histórias de dois assassinos, um boxeador e um casal de assaltantes se cruzam em Los Angeles.",
+      "capa": "https://picsum.photos/seed/pulpfictiontempodeviolencia/400/600",
+      "duracao": 154
+    },
+    {
+      "id": 175,
+      "titulo": "Os Infiltrados",
+      "genero": "Crime",
+      "ano": 2006,
+      "nota": 8.5,
+      "sinopse": "Um policial se infiltra na máfia enquanto um criminoso se infiltra na polícia, e ambos correm para descobrir a identidade um do outro.",
+      "capa": "https://picsum.photos/seed/osinfiltrados/400/600",
+      "duracao": 151
+    },
+    {
+      "id": 176,
+      "titulo": "Scarface",
+      "genero": "Crime",
+      "ano": 1983,
+      "nota": 8.3,
+      "sinopse": "Um imigrante cubano sobe rapidamente na hierarquia do narcotráfico de Miami até perder o controle do próprio império.",
+      "capa": "https://picsum.photos/seed/scarface/400/600",
+      "duracao": 170
+    },
+    {
+      "id": 177,
+      "titulo": "Os Bons Companheiros",
+      "genero": "Crime",
+      "ano": 1990,
+      "nota": 8.7,
+      "sinopse": "Um jovem cresce fascinado pelo estilo de vida da máfia e acaba se tornando parte dela.",
+      "capa": "https://picsum.photos/seed/osbonscompanheiros/400/600",
+      "duracao": 146
+    },
+    {
+      "id": 178,
+      "titulo": "Sicario: Terra de Ninguém",
+      "genero": "Crime",
+      "ano": 2015,
+      "nota": 7.6,
+      "sinopse": "Uma agente do FBI se junta a uma força-tarefa em uma operação obscura contra o tráfico na fronteira com o México.",
+      "capa": "https://picsum.photos/seed/sicarioterradeninguem/400/600",
+      "duracao": 121
+    },
+    {
+      "id": 179,
+      "titulo": "Heat - A Hora da Verdade",
+      "genero": "Crime",
+      "ano": 1995,
+      "nota": 8.3,
+      "sinopse": "Um detetive obstinado e um ladrão meticuloso se enfrentam em um jogo de gato e rato em Los Angeles.",
+      "capa": "https://picsum.photos/seed/heatahoradaverdade/400/600",
+      "duracao": 170
+    },
+    {
+      "id": 180,
+      "titulo": "Anatomia de uma Queda",
+      "genero": "Crime",
+      "ano": 2023,
+      "nota": 7.7,
+      "sinopse": "Uma escritora se torna a principal suspeita da morte do marido encontrado sem vida na neve perto de casa.",
+      "capa": "https://picsum.photos/seed/anatomiadeumaqueda/400/600",
+      "duracao": 152
+    },
+    {
+      "id": 181,
+      "titulo": "O Lobo de Wall Street",
+      "genero": "Crime",
+      "ano": 2013,
+      "nota": 8.2,
+      "sinopse": "Um corretor inescrupuloso constrói uma fortuna através de fraudes financeiras enquanto mergulha em excessos.",
+      "capa": "https://picsum.photos/seed/olobodewallstreet/400/600",
+      "duracao": 180
+    },
+    {
+      "id": 182,
+      "titulo": "American History X",
+      "genero": "Crime",
+      "ano": 1998,
+      "nota": 8.5,
+      "sinopse": "Um ex-neonazista tenta impedir que o irmão mais novo siga o mesmo caminho de ódio que ele percorreu.",
+      "capa": "https://picsum.photos/seed/americanhistoryx/400/600",
+      "duracao": 119
+    },
+    {
+      "id": 183,
+      "titulo": "Drive",
+      "genero": "Crime",
+      "ano": 2011,
+      "nota": 7.8,
+      "sinopse": "Um dublê e motorista de fuga se envolve com a vizinha e acaba mergulhado em um plano criminoso perigoso.",
+      "capa": "https://picsum.photos/seed/drive/400/600",
+      "duracao": 100
+    },
+    {
+      "id": 184,
+      "titulo": "Sin City - A Cidade do Pecado",
+      "genero": "Crime",
+      "ano": 2005,
+      "nota": 8,
+      "sinopse": "Histórias entrelaçadas de violência e vingança se desenrolam nas ruas sombrias de uma cidade corrupta.",
+      "capa": "https://picsum.photos/seed/sincityacidadedopecado/400/600",
+      "duracao": 124
+    },
+    {
+      "id": 185,
+      "titulo": "Onde os Fracos Não Têm Vez",
+      "genero": "Crime",
+      "ano": 2007,
+      "nota": 8.1,
+      "sinopse": "Um caçador encontra dinheiro de um negócio de drogas que deu errado e passa a ser perseguido por um assassino implacável.",
+      "capa": "https://picsum.photos/seed/ondeosfracosnaotemvez/400/600",
+      "duracao": 122
+    },
+    {
+      "id": 186,
+      "titulo": "Trainspotting - Sem Limites",
+      "genero": "Crime",
+      "ano": 1996,
+      "nota": 8.1,
+      "sinopse": "Um grupo de amigos heroinômanos em Edimburgo tenta, sem muito sucesso, escapar do próprio vício e da vida marginal.",
+      "capa": "https://picsum.photos/seed/trainspottingsemlimites/400/600",
+      "duracao": 94
+    },
+    {
+      "id": 187,
+      "titulo": "Bonnie e Clyde - Uma Rajada de Balas",
+      "genero": "Crime",
+      "ano": 1967,
+      "nota": 7.7,
+      "sinopse": "Um casal de assaltantes percorre o interior dos Estados Unidos cometendo roubos durante a Grande Depressão.",
+      "capa": "https://picsum.photos/seed/bonnieeclydeumarajadadebalas/400/600",
+      "duracao": 111
+    },
+    {
+      "id": 188,
+      "titulo": "O Resgate do Soldado Ryan",
+      "genero": "Guerra",
+      "ano": 1998,
+      "nota": 8.6,
+      "sinopse": "Um pelotão recebe a missão de encontrar e trazer para casa um soldado cujos irmãos morreram em combate.",
+      "capa": "https://picsum.photos/seed/oresgatedosoldadoryan/400/600",
+      "duracao": 169
+    },
+    {
+      "id": 189,
+      "titulo": "Cartas de Iwo Jima",
+      "genero": "Guerra",
+      "ano": 2006,
+      "nota": 7.9,
+      "sinopse": "Soldados japoneses enfrentam a batalha de Iwo Jima sabendo que dificilmente sobreviverão ao confronto.",
+      "capa": "https://picsum.photos/seed/cartasdeiwojima/400/600",
+      "duracao": 141
+    },
+    {
+      "id": 190,
+      "titulo": "Dunkirk",
+      "genero": "Guerra",
+      "ano": 2017,
+      "nota": 7.8,
+      "sinopse": "Soldados aliados cercados na praia de Dunquerque aguardam um resgate em meio a ataques constantes.",
+      "capa": "https://picsum.photos/seed/dunkirk/400/600",
+      "duracao": 106
+    },
+    {
+      "id": 191,
+      "titulo": "1917",
+      "genero": "Guerra",
+      "ano": 2019,
+      "nota": 8.2,
+      "sinopse": "Dois soldados britânicos atravessam o território inimigo para entregar uma mensagem que pode salvar milhares de vidas.",
+      "capa": "https://picsum.photos/seed/1917/400/600",
+      "duracao": 119
+    },
+    {
+      "id": 192,
+      "titulo": "Platoon",
+      "genero": "Guerra",
+      "ano": 1986,
+      "nota": 8.1,
+      "sinopse": "Um jovem recruta enfrenta os horrores da Guerra do Vietnã e o conflito entre dois sargentos de visões opostas.",
+      "capa": "https://picsum.photos/seed/platoon/400/600",
+      "duracao": 120
+    },
+    {
+      "id": 193,
+      "titulo": "Nascido para Matar",
+      "genero": "Guerra",
+      "ano": 1987,
+      "nota": 8,
+      "sinopse": "Recrutas passam por um treinamento brutal antes de serem enviados à linha de frente da Guerra do Vietnã.",
+      "capa": "https://picsum.photos/seed/nascidoparamatar/400/600",
+      "duracao": 116
+    },
+    {
+      "id": 194,
+      "titulo": "Até o Último Homem",
+      "genero": "Guerra",
+      "ano": 2016,
+      "nota": 8.1,
+      "sinopse": "Um soldado que se recusa a portar armas se torna herói ao salvar dezenas de companheiros desarmado em Okinawa.",
+      "capa": "https://picsum.photos/seed/ateoultimohomem/400/600",
+      "duracao": 139
+    },
+    {
+      "id": 195,
+      "titulo": "Jojo Rabbit",
+      "genero": "Guerra",
+      "ano": 2019,
+      "nota": 7.9,
+      "sinopse": "Um garoto membro da juventude nazista descobre que a mãe esconde uma jovem judia em casa.",
+      "capa": "https://picsum.photos/seed/jojorabbit/400/600",
+      "duracao": 108
+    },
+    {
+      "id": 196,
+      "titulo": "Os Miseráveis",
+      "genero": "Musical",
+      "ano": 2012,
+      "nota": 7.6,
+      "sinopse": "Um ex-prisioneiro busca redenção enquanto é perseguido por um inspetor implacável na França do século XIX.",
+      "capa": "https://picsum.photos/seed/osmiseraveis/400/600",
+      "duracao": 158
+    },
+    {
+      "id": 197,
+      "titulo": "Chicago",
+      "genero": "Musical",
+      "ano": 2002,
+      "nota": 7.1,
+      "sinopse": "Duas mulheres presas por assassinato disputam fama e atenção da imprensa em meio a números musicais extravagantes.",
+      "capa": "https://picsum.photos/seed/chicago/400/600",
+      "duracao": 113
+    },
+    {
+      "id": 198,
+      "titulo": "Mamma Mia!",
+      "genero": "Musical",
+      "ano": 2008,
+      "nota": 6.4,
+      "sinopse": "Antes do casamento, uma noiva convida três homens que podem ser seu pai biológico para descobrir a verdade.",
+      "capa": "https://picsum.photos/seed/mammamia/400/600",
+      "duracao": 108
+    },
+    {
+      "id": 199,
+      "titulo": "O Rei do Show",
+      "genero": "Musical",
+      "ano": 2017,
+      "nota": 7.6,
+      "sinopse": "Um visionário cria um espetáculo circense que desafia os padrões de beleza e normalidade da época.",
+      "capa": "https://picsum.photos/seed/oreidoshow/400/600",
+      "duracao": 105
+    },
+    {
+      "id": 200,
+      "titulo": "Moulin Rouge - Amor em Vermelho",
+      "genero": "Musical",
+      "ano": 2001,
+      "nota": 7.6,
+      "sinopse": "Um escritor se apaixona por uma cortesã enquanto ambos vivem a efervescência boêmia de Paris no início do século XX.",
+      "capa": "https://picsum.photos/seed/moulinrougeamoremvermelho/400/600",
+      "duracao": 127
+    }
+  ],
+  "favoritos": [
+    {
+      "id": 1,
+      "usuarioId": 1,
+      "filmeId": 1
+    },
+    {
+      "id": 2,
+      "usuarioId": 1,
+      "filmeId": 92
+    },
+    {
+      "id": 3,
+      "usuarioId": 1,
+      "filmeId": 70
+    },
+    {
+      "id": 4,
+      "usuarioId": 2,
+      "filmeId": 158
+    },
+    {
+      "id": 5,
+      "usuarioId": 2,
+      "filmeId": 126
+    },
+    {
+      "usuarioId": 1,
+      "filmeId": 2,
+      "id": 6
+    }
+  ]
+}
